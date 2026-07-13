@@ -34,6 +34,13 @@ Adi Wahyu Pribadi, S.Si., M.Kom
 
 ---
 </div>
+<h2 align="center">Lampiran</h2>
+<a href="https://canva.link/sctizk6w7in671m"> Link Canva</a>
+<br><br>
+<a href="https://youtu.be/Ou456RXcA-Q"> Link Youtube</a>
+<br><br>
+<a href="https://www.figma.com/design/Y1RfRtHcmJkhI9NbeBoWMt/APBO?node-id=0-1&t=M7nbpuAWKrHFlo5S-1"> Link Figma</a>
+
 
 <h2 align="center">Pendahuluan</h2>
 <h4>Latar Belakang Pemilihan Topik</h4>
@@ -351,3 +358,10 @@ Berikut adalah relasi **asosiasi** yang terdapat dalam class diagram:
 <p align="center">
 <img src="image/activity-diagram.svg" width="700" height="700" align="center">
 </p>
+
+<h2 align="center">Lampiran</h2>
+<a href="https://canva.link/sctizk6w7in671m"> Link Canva</a>
+<br><br>
+<a href="https://youtu.be/Ou456RXcA-Q"> Link Youtube</a>
+<br><br>
+<a href="https://www.figma.com/design/Y1RfRtHcmJkhI9NbeBoWMt/APBO?node-id=0-1&t=M7nbpuAWKrHFlo5S-1"> Link Figma</a>
